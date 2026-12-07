@@ -131,7 +131,8 @@ To create the solid model from given drawing and section the solid model
 ![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
 
 ## OUTPUT:
-<img width="1489" height="1056" alt="image" src="https://github.com/user-attachments/assets/bd34638d-a3fc-47eb-8ab7-145bca675bc4" />
+<img width="1490" height="1056" alt="image" src="https://github.com/user-attachments/assets/7ddaef6d-4220-4461-8455-4d3101f8f6bb" />
+
 
 
 ## RESULT:
